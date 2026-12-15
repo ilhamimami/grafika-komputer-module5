@@ -1,0 +1,96 @@
+{
+  "model": "model_modul5.glb",
+  "_comment": "Educational hotspots for Lazzaretto di Verona.",
+  "hotspots": [
+    {
+      "id": "foundation",
+      "part": "foundation",
+      "position": [
+        99.48,
+        94.65,
+        104.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "name_en": "Foundation",
+      "name_id": "Fondasi Bangunan",
+      "text_en": "The foundation forms the base of the building and supports the structure above it.",
+      "text_id": "Fondasi merupakan bagian dasar bangunan yang menopang struktur di atasnya."
+    },
+    {
+      "id": "columns",
+      "part": "columns",
+      "position": [
+        99.48,
+        98.00,
+        113.00
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "name_en": "Supporting Columns",
+      "name_id": "Tiang Penyangga",
+      "text_en": "The circular arrangement of columns supports the roof and creates an open passage around the central area.",
+      "text_id": "Deretan tiang yang tersusun melingkar berfungsi menopang atap dan membentuk jalur terbuka."
+    },
+    {
+      "id": "roof",
+      "part": "roof",
+      "position": [
+        99.48,
+        100.50,
+        113.00
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "name_en": "Circular Roof",
+      "name_id": "Atap Melingkar",
+      "text_en": "The circular roof covers the surrounding colonnade and protects the space below it.",
+      "text_id": "Atap melingkar menaungi deretan tiang dan melindungi area di bawahnya."
+    },
+    {
+      "id": "upper-drum",
+      "part": "upper-drum",
+      "position": [
+        99.48,
+        104.50,
+        104.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "name_en": "Upper Drum",
+      "name_id": "Bagian Silinder Atas",
+      "text_en": "The cylindrical structure rises above the circular roof and forms the uppermost visible part of the building.",
+      "text_id": "Struktur berbentuk silinder ini berada di atas atap melingkar dan menjadi bagian tertinggi bangunan."
+    },
+    {
+      "id": "central-area",
+      "part": "central-area",
+      "position": [
+        99.48,
+        95.50,
+        104.25
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "name_en": "Central Area",
+      "name_id": "Area Tengah",
+      "text_en": "The central area is surrounded by the circular arrangement of columns.",
+      "text_id": "Area tengah dikelilingi oleh susunan tiang berbentuk melingkar."
+    }
+  ]
+}

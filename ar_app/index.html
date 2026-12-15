@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Lazzaretto AR Explainer</title>
+
+  <meta name="description" content="Interactive AR exploration of Lazzaretto di Verona.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js">
+  </script>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <h1>Lazzaretto <span class="accent">AR Explainer</span></h1>
+
+    <div class="topbar-controls">
+      <button id="lang-toggle" class="pill-button">
+        EN / ID
+      </button>
+
+      <button id="quiz-toggle" class="pill-button" aria-pressed="false">
+        Quiz mode: off
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <model-viewer id="viewer" src="assets/model_modul5.glb" alt="3D photogrammetry model of Lazzaretto di Verona" ar
+      ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ar-placement="floor" camera-controls
+      touch-action="pan-y" shadow-intensity="1" exposure="1" environment-image="neutral" camera-orbit="35deg 75deg 35m"
+      min-camera-orbit="auto 20deg auto" max-camera-orbit="auto 100deg auto" field-of-view="30deg">
+
+      <div class="poster" slot="poster">
+        <p>Loading Lazzaretto 3D model...</p>
+      </div>
+
+      <button slot="ar-button" id="ar-button" class="pill-button ar-button">
+        View in your space (AR)
+      </button>
+
+    </model-viewer>
+
+    <aside id="info-panel" class="info-panel" hidden>
+      <button id="info-close" class="info-close" aria-label="Close">
+        &times;
+      </button>
+
+      <h2 id="info-title"></h2>
+      <p id="info-text"></p>
+    </aside>
+
+    <div id="quiz-banner" class="quiz-banner" hidden>
+      <span>
+        Tap the part named:
+        <strong id="quiz-target"></strong>
+      </span>
+
+      <span id="quiz-score"></span>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>
+      Module 5 -- Grafika Komputer / Computer Graphics,
+      S1 Informatika, UM Surabaya.
+      3D Model: Lazzaretto di Verona, based on photogrammetry.
+      Educational content describes the architectural features
+      of the historical building.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
